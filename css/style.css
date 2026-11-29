@@ -1386,6 +1386,19 @@ footer {
         padding-bottom: 44px;
     }
 
+    #about .about_page_tagline,
+    #about .about_page_story p,
+    #about_page .about_page_tagline,
+    #about_page .about_page_story p {
+        text-wrap: balance;
+    }
+
+    #about .about_page_tagline span,
+    #about .about_page_story span,
+    #about_page .about_page_story span {
+        display: inline-block;
+    }
+
     /*  about moreここから*/
     .about_wrap {
         position: relative;
