@@ -1184,9 +1184,13 @@ footer {
     padding-bottom: 15px;
 }
 
-.about_page_profile .item_picture {
-    width: 200px;
-    margin-inline: auto;
+.about_page_profile {
+    display: grid;
+    justify-items: center;
+}
+
+.about_page_profile img {
+    height: auto;
 }
 
 /*  about moreここから*/
