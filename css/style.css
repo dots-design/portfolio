@@ -1195,53 +1195,61 @@ footer {
 
 /*  about moreここから*/
 .about_wrap {
-    display: flex;
-    justify-content: right;
-    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 15% 70% 15%;
+    grid-template-rows: 1fr 35px 65px max-content 1fr calc(6.76% + 8mm);
+    align-items: start;
+    margin: 80px auto 0 80px;
     position: relative;
-    max-width: 1000px;
-    margin-top: 80px;
-    margin-left: 80px;
     background-image: url("../images/about_apple.png");
-    height: 428px;
-    width: 400px;
+    width: 100%;
+    max-width: 400px;
+    aspect-ratio: 401 / 429;
     background-repeat: no-repeat;
     background-size: 100% auto;
 }
 
+.about_page_about_more_title,
+.about_page_about_more_apple,
+.about_page_about_more_text {
+    grid-column: 2;
+}
+
 .about_page_about_more_title {
-    position: absolute;
-    top: 50px;
-    left: 160px;
+    grid-row: 2;
+    justify-self: center;
     font-weight: 700;
 }
+
 .about_page_about_more_apple {
-    position: absolute;
-    top: 85px;
-    left: 185px;
+    grid-row: 3;
+    justify-self: center;
+}
+
+.about_page_about_more_apple img {
+    display: block;
 }
 
 .about_page_about_more_text {
-    position: absolute;
-    top: 150px;
-    left: 65px;
-    font-size: 14px;
+    grid-row: 4;
+    font-size: clamp(12px, 3.5vw, 14px);
     line-height: 1.6;
-    z-index: 2;
+    text-align: left;
 }
 
 /* carrierここから */
 .about_wrap_right {
     position: relative;
     display: grid;
-    grid-template-rows: 35px 65px auto;
+    grid-template-rows: 35px 65px max-content;
     align-items: start;
     box-sizing: border-box;
     width: 100%;
     max-width: 440px;
     aspect-ratio: 1;
     margin: -150px 0 0 auto;
-    padding: 50px 66px 0;
+    align-content: center;
+    padding: 0 66px;
     background-color: rgba(147, 131, 131, 0.08);
     border-radius: 50%;
     text-align: center;
@@ -1258,6 +1266,12 @@ footer {
     background: center bottom / 400px auto no-repeat url("../images/about_apple.png");
 }
 
+.about_wrap_right > .about_page_carrier_title,
+.about_wrap_right > .about_page_carrier_apple,
+.about_wrap_right > .about_page_carrier_text {
+    transform: translateY(-4mm);
+}
+
 .about_page_carrier_title {
     font-weight: 700;
 }
@@ -1268,12 +1282,8 @@ footer {
 
 .about_page_carrier_text {
     font-size: 14px;
-    line-height: 1.85;
+    line-height: 1.6;
     text-align: left;
-}
-
-.about_page_carrier_text p + p {
-    margin-top: 0.6em;
 }
 
 /* contactここから */
@@ -1401,16 +1411,16 @@ footer {
 
     /*  about moreここから*/
     .about_wrap {
-        position: relative;
-        margin-top: 100px;
-        margin-left: -30px;
+        grid-template-columns: 14% 72% 14%;
+        grid-template-rows: 1fr 27px 47px max-content 1fr calc(6.76% + 8mm);
+        margin: 100px auto 0;
     }
 
     /* carrierここから */
     .about_wrap_right {
         margin: 60px auto 0;
-        grid-template-rows: 27px 37px auto;
-        padding: 38px 13% 0;
+        grid-template-rows: 27px 37px max-content;
+        padding: 0 13%;
     }
 
     .about_page_carrier_apple img {
@@ -1419,7 +1429,6 @@ footer {
 
     .about_page_carrier_text {
         font-size: clamp(12px, 3.75vw, 13px);
-        line-height: 1.4;
     }
 
     .about_wrap2 {
