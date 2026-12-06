@@ -156,6 +156,10 @@
     border-bottom: 1px solid #938383;
 }
 
+.capture_with_images h2 {
+    margin-bottom: 20px;
+}
+
 /* 実績９ */
 .capture2 {
     padding-bottom: 50px;
